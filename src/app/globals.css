@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+  --font-grotesk: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-plex: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-plex-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", monospace;
+}
+
+body {
+  min-height: 100dvh;
+}
+
+::selection {
+  background: #E3A008;
+  color: #0B1220;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+.focus-ring:focus-visible {
+  outline: 2px solid #E3A008;
+  outline-offset: 2px;
+}
+
+.input {
+  background: #0B1220;
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 0.5rem;
+  padding: 0.6rem 0.75rem;
+  color: #F2EFE6;
+  font-size: 0.875rem;
+  width: 100%;
+}
+
+.input:focus-visible {
+  outline: 2px solid #E3A008;
+  outline-offset: 1px;
+}
